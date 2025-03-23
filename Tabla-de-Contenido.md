@@ -1,5 +1,3 @@
-# Tabla de Contenido
-
 - [1. Introducción](#1-introduccion)  
   - [1.1 Objetivo](#11-objetivo)  
   - [1.2 Alcance](#12-alcance)  
