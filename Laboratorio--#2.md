@@ -1,6 +1,6 @@
 Laboratorio 2
 
-#  1. Introducción  
+## 1. Introducción  
    - [1.1 Objetivo](#11-objetivo)  
    - [1.2 Alcance](#12-alcance)  
    - [1.3 Herramientas](#13-herramientas)
