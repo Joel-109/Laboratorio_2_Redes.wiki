@@ -7,7 +7,7 @@
   - [2.1 Montaje Experimental](#21-montaje-experimental)  
   - [2.2 Configuración del Montaje Experimental](#22-configuracion-del-montaje-experimental)  
   - [2.3 Verificación del Montaje Experimental](#23-verificacion-del-montaje-experimental)  
-- [3. Configuraciones]
+- [3. Configuraciones](#configuraciones)
 - [4. Preguntas Procedimentales](#3-preguntas-procedimentales)  
   - [4.1 Esquema de Direccionamiento](#31-esquema-de-direccionamiento)  
   - [4.2 Topología Cableado Estructurado](#32-topologia-cableado-estructurado)  
